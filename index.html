@@ -88,7 +88,11 @@ button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer
 @keyframes resIn{from{transform:translateY(-30px) rotate(-4deg);opacity:0}to{transform:rotate(.8deg);opacity:1}}
 .endBtns{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:10px}
 .endBtns .row{display:flex;gap:10px;justify-content:center;width:100%}
-.endBtns .row button{min-height:44px;padding:0 16px;font-size:15px;color:var(--ink);border-bottom:2px solid var(--ink)}
+.agRow{display:flex;gap:10px;align-items:flex-end;justify-content:center}
+#bPost{flex:none;width:54px;height:54px;padding:0;display:flex;align-items:center;justify-content:center;background:var(--ink);border-radius:16px;box-shadow:0 4px 0 #1b120c}
+#bPost svg{width:24px;height:24px}
+#bPost:active{transform:translateY(3px)}
+@media (max-height:700px){#bPost{width:48px;height:48px}}
 #bAgain{width:min(70vw,250px);height:54px;background:var(--teal);color:var(--paper);border:3px solid var(--ink);border-radius:28px 28px 22px 22px;font-size:20px;letter-spacing:.1em;box-shadow:0 4px 0 var(--ink)}
 #bAgain:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
 
@@ -135,8 +139,7 @@ button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer
   <div class="wrap">
     <div id="resBox"><canvas id="res" width="1080" height="1350"></canvas></div>
     <div class="endBtns">
-      <button id="bAgain"></button>
-      <div class="row"><button id="bSave"></button><button id="bPost"></button></div>
+      <div class="agRow"><button id="bAgain"></button><button id="bPost" aria-label="Xでポスト"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z" fill="#fff"/></svg></button></div>
     </div>
   </div>
 </main>
@@ -170,7 +173,7 @@ button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer
 <script src="sfx.js?v=1"></script>
 <script src="atlas.js?v=1"></script>
 <script src="data.js?v=1"></script>
-<script src="game.js?v=1"></script>
+<script src="game.js?v=2"></script>
 <script src="support.js?v=2" data-ja="シャボン液" data-en="a bottle of bubble soap"></script>
 </body>
 </html>
